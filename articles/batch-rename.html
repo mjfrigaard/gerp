@@ -50,6 +50,9 @@
     <li><a class="dropdown-item" href="../articles/paths.html">Folder paths</a></li>
     <li><a class="dropdown-item" href="../articles/names.html">Naming objects &amp; files</a></li>
     <li><a class="dropdown-item" href="../articles/batch-rename.html">Batch renaming files</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><h6 class="dropdown-header" data-toc-skip>Developer</h6></li>
+    <li><a class="dropdown-item" href="../articles/call-stacks.html">Call stacks</a></li>
   </ul>
 </li>
 <li class="nav-item"><a class="nav-link" href="../news/index.html">Changelog</a></li>
@@ -105,7 +108,7 @@ folder.</p>
 <p>Confirm this with <code><a href="../reference/grp_path.html">gerp::grp_path()</a></code></p>
 <div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">gerp</span><span class="fu">::</span><span class="fu"><a href="../reference/grp_path.html">grp_path</a></span><span class="op">(</span><span class="va">tmp_files</span>, tree <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
-<span><span class="co">#&gt; <span style="color: #0000BB; font-weight: bold;">/tmp/RtmpzIzi2p/filenames</span></span></span>
+<span><span class="co">#&gt; <span style="color: #0000BB; font-weight: bold;">/tmp/RtmpTUgVTa/filenames</span></span></span>
 <span><span class="co">#&gt; ├── JW7d^(2sl@deletethisandyourcareerisoverWx2.txt</span></span>
 <span><span class="co">#&gt; ├── Joe's Filenames Use Space and Punctuation.xlsx</span></span>
 <span><span class="co">#&gt; ├── <span style="color: #BB00BB; font-weight: bold;">fig 2.png</span></span></span>
@@ -142,11 +145,11 @@ date, but other options include <code>"birth"</code>,
 <p>Then rename the files:</p>
 <div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">gerp</span><span class="fu">::</span><span class="fu"><a href="../reference/grp_batch_rename.html">grp_batch_rename</a></span><span class="op">(</span><span class="va">tmp_files</span><span class="op">)</span></span>
-<span><span class="co">#&gt; <span style="color: #00BB00;">✔</span> Renamed 5 files in <span style="color: #0000BB;">/tmp/RtmpzIzi2p/filenames</span></span></span></code></pre></div>
+<span><span class="co">#&gt; <span style="color: #00BB00;">✔</span> Renamed 5 files in <span style="color: #0000BB;">/tmp/RtmpTUgVTa/filenames</span></span></span></code></pre></div>
 <p>And confirm with <code><a href="../reference/grp_path.html">gerp::grp_path()</a></code></p>
 <div class="sourceCode" id="cb6"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">gerp</span><span class="fu">::</span><span class="fu"><a href="../reference/grp_path.html">grp_path</a></span><span class="op">(</span><span class="va">tmp_files</span>, tree <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
-<span><span class="co">#&gt; <span style="color: #0000BB; font-weight: bold;">/tmp/RtmpzIzi2p/filenames</span></span></span>
+<span><span class="co">#&gt; <span style="color: #0000BB; font-weight: bold;">/tmp/RtmpTUgVTa/filenames</span></span></span>
 <span><span class="co">#&gt; ├── <span style="color: #BB00BB; font-weight: bold;">2026-12-04_fig-2.png</span></span></span>
 <span><span class="co">#&gt; ├── <span style="color: #BB00BB; font-weight: bold;">2026-12-04_figure-1.png</span></span></span>
 <span><span class="co">#&gt; ├── 2026-12-04_joes-filenames-use-space-and-punctuation.xlsx</span></span>

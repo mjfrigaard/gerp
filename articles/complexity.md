@@ -64,12 +64,12 @@ Any function or R6 class whose name never appears in a file under
 - `clean_stem`
 - `copy_result`
 - `grp_data`
-- `grp_fpath`
 - `insert_text`
 - `grp_dev`
 - `check_home_dir`
 - `check_nested_proj`
 - `proj_criteria`
+- `grp_fpath`
 - `grp_report`
 
 This list comes from a name match, not line coverage. A function called

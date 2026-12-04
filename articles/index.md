@@ -4,6 +4,8 @@
 
 - [Batch-rename
   files](https://mjfrigaard.github.io/gerp/articles/batch-rename.md):
+- [Call
+  stacks](https://mjfrigaard.github.io/gerp/articles/call-stacks.md):
 - [Good enough
   code](https://mjfrigaard.github.io/gerp/articles/code.md):
 - [Code
