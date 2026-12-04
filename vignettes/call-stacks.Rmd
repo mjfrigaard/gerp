@@ -1,0 +1,54 @@
+---
+title: "Call stacks"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Call stacks}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r}
+#| label: setup
+#| include: false
+knitr::opts_chunk$set(collapse = TRUE, comment = "#>")
+```
+
+Most gerp functions write one template and stop. Two of them do more: `grp_create()` builds a whole project, and `grp_batch_rename()` renames every file in a folder. This article shows how each one connects to the helpers in `R/`.
+
+The trees below come from [`stackcallr`](https://mjfrigaard.github.io/stackcallr/). `call_tree_dir()` parses the files in `R/` without running them.
+
+## grp_create()
+
+`grp_create()` checks the path first. `check_home_dir()` asks before it creates a project in the home folder, and `check_nested_proj()` asks before it creates one inside another project. Then the five folder functions each write their templates, and `ide_call()` opens the new project in RStudio or Positron.
+
+```{r}
+#| label: call-stack-grp-create
+#| eval: !expr requireNamespace("stackcallr", quietly = TRUE)
+#| collapse: false
+#| comment: ""
+stackcallr::call_tree_dir("../R", root = "grp_create")
+```
+
+The five folder functions (`grp_setup()`, `grp_code()`, `grp_data()`, `grp_dev()`, and `grp_report()`) have the same one step tree. Each one calls `use_grp_template()`:
+
+```{r}
+#| label: call-stack-grp-setup
+#| eval: !expr requireNamespace("stackcallr", quietly = TRUE)
+#| collapse: false
+#| comment: ""
+stackcallr::call_tree_dir("../R", root = "grp_setup")
+```
+
+## grp_batch_rename()
+
+`grp_batch_rename()` reads the file dates with `fs`, then passes the names to `grp_fname()`. `grp_fname()` cleans each name with `clean_stem()` and adds the date prefix. Its last step, `copy_result()`, copies a single name to the clipboard; `grp_batch_rename()` turns that off with `clip = FALSE`.
+
+```{r}
+#| label: call-stack-grp-batch-rename
+#| eval: !expr requireNamespace("stackcallr", quietly = TRUE)
+#| collapse: false
+#| comment: ""
+stackcallr::call_tree_dir("../R", root = "grp_batch_rename")
+```
+
+The [Batch renaming files](batch-rename.html) article shows `grp_batch_rename()` at work on a folder.

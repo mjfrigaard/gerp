@@ -52,6 +52,10 @@ navbar:
       href: articles/names.html
     - text: Batch renaming files
       href: articles/batch-rename.html
+    - text: -------
+    - text: "Developer"
+    - text: Call stacks
+      href: articles/call-stacks.html
 
 reference:
 - title: "Function reference"
