@@ -6,6 +6,8 @@
   files](https://mjfrigaard.github.io/gerp/articles/batch-rename.md):
 - [Good enough
   code](https://mjfrigaard.github.io/gerp/articles/code.md):
+- [Code
+  complexity](https://mjfrigaard.github.io/gerp/articles/complexity.md):
 - [create](https://mjfrigaard.github.io/gerp/articles/create.md):
 - [Good enough
   data](https://mjfrigaard.github.io/gerp/articles/data.md):

@@ -45,9 +45,9 @@ file.create(file.path(tmp, c("My File.txt", "Joe's DATA (final).csv")))
 #> [1] TRUE TRUE
 grp_batch_rename(tmp, dry_run = TRUE)
 #>                                                     old
-#> 1 /tmp/RtmpDzzcY9/rename-example/Joe's DATA (final).csv
-#> 2            /tmp/RtmpDzzcY9/rename-example/My File.txt
+#> 1 /tmp/RtmpMM1H90/rename-example/Joe's DATA (final).csv
+#> 2            /tmp/RtmpMM1H90/rename-example/My File.txt
 #>                                                             new
-#> 1 /tmp/RtmpDzzcY9/rename-example/2026-09-25_joes-data-final.csv
-#> 2         /tmp/RtmpDzzcY9/rename-example/2026-09-25_my-file.txt
+#> 1 /tmp/RtmpMM1H90/rename-example/2026-12-04_joes-data-final.csv
+#> 2         /tmp/RtmpMM1H90/rename-example/2026-12-04_my-file.txt
 ```

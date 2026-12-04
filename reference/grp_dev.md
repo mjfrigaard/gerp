@@ -23,5 +23,5 @@ grp_dev(path = ".")
 ``` r
 tmp <- file.path(tempdir(), "dev-example")
 grp_dev(tmp)
-#> ✔ Writing /tmp/RtmpDzzcY9/dev-example/dev/notebook.Rmd
+#> ✔ Writing /tmp/RtmpMM1H90/dev-example/dev/notebook.Rmd
 ```
