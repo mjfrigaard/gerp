@@ -1,20 +1,21 @@
 ---
 title: "Folder paths"
-output: rmarkdown::html_vignette
 vignette: >
   %\VignetteIndexEntry{Folder paths}
-  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEngine{quarto::html}
   %\VignetteEncoding{UTF-8}
 ---
 
-```{r, include = FALSE}
+```{r}
+#| include: false
 knitr::opts_chunk$set(
   collapse = TRUE,
   comment = "#>"
 )
 ```
 
-```{r setup}
+```{r}
+#| label: setup
 library(gerp)
 ```
 
@@ -84,7 +85,13 @@ Let's assume I've created a `projects/` folder for my new R projects. This new `
 
 <br>
 
-```{r my-projects, echo=FALSE, eval=TRUE, out.width='70%', fig.align='center', fig.cap='folder structure on macOS'}
+```{r}
+#| label: my-projects
+#| echo: false
+#| eval: true
+#| out-width: 70%
+#| fig-align: center
+#| fig-cap: folder structure on macOS
 knitr::include_graphics("../man/figures/my-projects.png")
 ```
 
@@ -104,7 +111,13 @@ If I'm using a Windows system, a similar `Projects/` folder might look like this
 
 <br>
 
-```{r my-folders-win, echo=FALSE, eval=TRUE, out.width='50%', fig.align='center', fig.cap='folder structure on Windows'}
+```{r}
+#| label: my-folders-win
+#| echo: false
+#| eval: true
+#| out-width: 50%
+#| fig-align: center
+#| fig-cap: folder structure on Windows
 knitr::include_graphics("../man/figures/my-folders-win.png")
 ```
 
@@ -124,7 +137,13 @@ A new RStudio session opens with the **Files** pane set to my `User` folder. You
 
 <br>
 
-```{r home-win, echo=FALSE, eval=TRUE, out.width='70%', fig.align='center', fig.cap='Home folder RStudio (PC)'}
+```{r}
+#| label: home-win
+#| echo: false
+#| eval: true
+#| out-width: 70%
+#| fig-align: center
+#| fig-cap: Home folder RStudio (PC)
 knitr::include_graphics("../man/figures/rstudio-files-pane-win.png")
 ```
 
@@ -140,7 +159,13 @@ Fortunately, RStudio helps me confirm my location by displaying the folder path 
 
 <br>
 
-```{r rstudio-files-path-win, echo=FALSE, eval=TRUE, out.width='95%', fig.align='center', fig.cap='Default working directory (Windows)'}
+```{r}
+#| label: rstudio-files-path-win
+#| echo: false
+#| eval: true
+#| out-width: 95%
+#| fig-align: center
+#| fig-cap: Default working directory (Windows)
 knitr::include_graphics("../man/figures/rstudio-files-path-win.png")
 ```
 
@@ -150,7 +175,13 @@ The folder RStudio initially displays in the **Files** pane is called the *defau
 
 <br>
 
-```{r new-default-wd.png, echo=FALSE, eval=TRUE, out.width='95%', fig.align='center', fig.cap='Change default working directory'}
+```{r}
+#| label: new-default-wd.png
+#| echo: false
+#| eval: true
+#| out-width: 95%
+#| fig-align: center
+#| fig-cap: Change default working directory
 knitr::include_graphics("../man/figures/new-default-wd.png")
 ```
 
@@ -160,7 +191,9 @@ R comes with a helpful function for printing our current working directory (or f
 
 On macOS, if I check my working directory, I see it's my user account folder:  
 
-```{r getwd, eval=FALSE}
+```{r}
+#| label: getwd
+#| eval: false
 getwd()
 [1] "/Users/mjfrigaard"
 ```
@@ -177,7 +210,9 @@ I'll focus on `dir()`, but the other two work in a similar way.
 
 Passing `dir()` directly to the console (with no other arguments) returns the list of folders in the default working directory:
 
-```{r dir, eval=FALSE}
+```{r}
+#| label: dir
+#| eval: false
 dir()
  [1] "Applications"        
  [2] "Creative Cloud Files"
@@ -198,7 +233,9 @@ dir()
 
 If we add the `full.names = TRUE` argument, we see the full path to the folders: 
 
-```{r dir-full.names, eval=FALSE}
+```{r}
+#| label: dir-full.names
+#| eval: false
 dir(full.names = TRUE)
  [1] "./Applications"        
  [2] "./Creative Cloud Files"
@@ -219,7 +256,9 @@ dir(full.names = TRUE)
 
 On a PC, `dir(full.names = TRUE)` might look like this: 
 
-```{r dir-PC, eval=FALSE}
+```{r}
+#| label: dir-PC
+#| eval: false
  dir(full.names = TRUE)
  [1] "./AppData"                                                             
  [2] "./Application Data"                                                   
@@ -263,7 +302,8 @@ These directory names are used to specify relative paths to other files and dire
 
 <br>
 
-```{bash, eval=FALSE}
+```{bash}
+#| eval: false
 root/
   └── folder/
         └── subfolder/
@@ -277,7 +317,8 @@ We'll use folder trees to describe the special directories implied by `"."` and 
 
 - 	`"."` represents the current folder the user is currently in. For example, if I am in the folder `"/user/jdoe/documents"`, the folder tree would look like this: 
 
-    ```{bash, eval = FALSE}
+    ```{bash}
+    #| eval: false
     users/
       └── jdoe/
             └── documents/ <- my location
@@ -285,7 +326,8 @@ We'll use folder trees to describe the special directories implied by `"."` and 
 
     -   In this case, `"."` refers to same location (`"/user/jdoe/documents"`)
     
-    ```{bash, eval = FALSE}
+    ```{bash}
+    #| eval: false
     users/
       └── jdoe/
             └── documents/ -> "." also my location
@@ -294,7 +336,8 @@ We'll use folder trees to describe the special directories implied by `"."` and 
 
 -	`".."` (dot dot) represents the *parent* folder. `..` is used to refer to the folder that *contains* the current folder. For example, if I am in the folder `"/user/jdoe/documents"`
 
-    ```{bash, eval = FALSE}
+    ```{bash}
+    #| eval: false
     users/
       └── jdoe/
             └── documents/ <- my location
@@ -302,7 +345,8 @@ We'll use folder trees to describe the special directories implied by `"."` and 
 
     -   Then `".."` refers to `"/user/jdoe"`
     
-    ```{bash, eval = FALSE}
+    ```{bash}
+    #| eval: false
     users/
       └── jdoe/ -> ".." parent folder
             └── documents/ 
@@ -321,7 +365,13 @@ We've already installed and loaded the `gerp` package, but sometimes handy to ex
 
 <br>
 
-```{r namespacing, echo=FALSE, eval=TRUE, out.width='40%', fig.align='center', fig.cap='All functions and objects in gerp'}
+```{r}
+#| label: namespacing
+#| echo: false
+#| eval: true
+#| out-width: 40%
+#| fig-align: center
+#| fig-cap: All functions and objects in gerp
 knitr::include_graphics("../man/figures/namespacing.png")
 ```
 
@@ -331,7 +381,13 @@ Using `package::function()` shows us all the functions and objects in a package.
 
 <br>
 
-```{r namespacing-doc, echo=FALSE, eval=TRUE, out.width='80%', fig.align='center', fig.cap='help for grp_path()'}
+```{r}
+#| label: namespacing-doc
+#| echo: false
+#| eval: true
+#| out-width: 80%
+#| fig-align: center
+#| fig-cap: help for grp_path()
 knitr::include_graphics("../man/figures/namespacing-doc.png")
 ```
 
@@ -339,7 +395,8 @@ knitr::include_graphics("../man/figures/namespacing-doc.png")
 
 To use `grp_path()`, start by entering a forward slash enclosed in quotes (`"/"`)
 
-```{r , eval=FALSE}
+```{r}
+#| eval: false
 gerp::grp_path("/")
 ```
 
@@ -349,7 +406,12 @@ Use `tree = TRUE` to see what's inside a folder, and `type = "rel"` to get a pat
 
 <br>
 
-```{r grp_path-png, echo=FALSE, fig.align='center', eval=TRUE, out.width='80%'}
+```{r}
+#| label: grp_path-png
+#| echo: false
+#| eval: true
+#| fig-align: center
+#| out-width: 80%
 knitr::include_graphics("../man/figures/grp_path.png")
 ```
 
@@ -359,14 +421,18 @@ knitr::include_graphics("../man/figures/grp_path.png")
 
 The `type` argument controls whether `gerp::grp_path()` returns a relative or absolute folder path. An absolute path returns the complete and specific location of the folder in the file system, starting from the root directory.
 
-```{r grp_path-abs, eval=FALSE}
+```{r}
+#| label: grp_path-abs
+#| eval: false
 gerp::grp_path("/Users/mjfrigaard/projects/", type = "abs")
 [1] "/Users/mjfrigaard/projects"
 ```
 
 A relative path refers to the location of the folder relative to the current working folder (i.e., the folder where the user is currently located). 
 
-```{r grp_path-rel, eval=FALSE}
+```{r}
+#| label: grp_path-rel
+#| eval: false
 gerp::grp_path("/Users/mjfrigaard/projects/", type = "rel")
 [1] "projects"
 ```
@@ -375,7 +441,9 @@ gerp::grp_path("/Users/mjfrigaard/projects/", type = "rel")
 
 If you'd like to see a folder tree for the path in `gerp::grp_path()`, you can set `tree` to `TRUE`
 
-```{r grp_path-tree, eval=FALSE}
+```{r}
+#| label: grp_path-tree
+#| eval: false
 gerp::grp_path("/Users/mjfrigaard/projects/", tree = TRUE)
 /Users/mjfrigaard/projects
 ├── apps
@@ -389,12 +457,16 @@ gerp::grp_path("/Users/mjfrigaard/projects/", tree = TRUE)
 
 The `grp_root()` function will return the 'root' folder path for your project. This comes in handy if you're looking for a certain file. 
 
-```{r grp_root, eval=FALSE}
+```{r}
+#| label: grp_root
+#| eval: false
 grp_root()
 /Users/mjfrigaard/projects/pkgs/gerp
 ```
 
-```{r grp_root_tree, eval=FALSE}
+```{r}
+#| label: grp_root_tree
+#| eval: false
 grp_root(tree = TRUE)
 /Users/mjfrigaard/projects/pkgs/gerp
 ├── DESCRIPTION
@@ -422,14 +494,18 @@ grp_root(tree = TRUE)
 
 `grp_fpath()` will return path to the current file in the **Source** pane.
 
-```{r grp_fpath, eval=FALSE}
+```{r}
+#| label: grp_fpath
+#| eval: false
 grp_fpath()
 /Users/mjfrigaard/projects/pkgs/gerp/vignettes/paths.Rmd
 ```
 
 If `tree` is set to `TRUE`, a folder tree is returned:
 
-```{r grp_fpath_tree, eval=FALSE}
+```{r}
+#| label: grp_fpath_tree
+#| eval: false
 grp_fpath(tree = TRUE)
 /Users/mjfrigaard/projects/pkgs/gerp/vignettes
 └── paths.Rmd
@@ -440,14 +516,18 @@ grp_fpath(tree = TRUE)
 
 `grp_lkp_path()` will return the folder tree (or trees) of the provided file or folder to `x`:
 
-```{r grp_lkp_path_dir, eval=FALSE}
+```{r}
+#| label: grp_lkp_path_dir
+#| eval: false
 # check for inst/ folder
 gerp::grp_lkp_path("inst")
 /Users/mjfrigaard/projects/pkgs/gerp
 └── inst
 ```
 
-```{r grp_lkp_path_dirs, eval=FALSE}
+```{r}
+#| label: grp_lkp_path_dirs
+#| eval: false
 # check for README.Rmd files
 gerp::grp_lkp_path(x = "README.Rmd")
 /Users/mjfrigaard/projects/pkgs/gerp

@@ -1,20 +1,21 @@
 ---
 title: "Good enough setup"
-output: rmarkdown::html_vignette
 vignette: >
   %\VignetteIndexEntry{Good enough setup}
-  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEngine{quarto::html}
   %\VignetteEncoding{UTF-8}
 ---
 
-```{r, include = FALSE}
+```{r}
+#| include: false
 knitr::opts_chunk$set(
   collapse = TRUE,
   comment = "#>"
 )
 ```
 
-```{r setup}
+```{r}
+#| label: setup
 library(gerp)
 ```
 
@@ -22,6 +23,10 @@ library(gerp)
 
 For quick setup, run the `grp_setup()` function to create `changelog.md`, `LICENSE`, `CITATION` and `requirements.md` files.
 
-```{r grp_setup, echo=FALSE, eval=TRUE, out.width='100%'}
+```{r}
+#| label: grp_setup
+#| echo: false
+#| eval: true
+#| out-width: 100%
 knitr::include_graphics("../man/figures/grp_setup.png")
 ```

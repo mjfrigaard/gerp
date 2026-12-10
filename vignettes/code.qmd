@@ -1,20 +1,21 @@
 ---
 title: "Good enough code"
-output: rmarkdown::html_vignette
 vignette: >
   %\VignetteIndexEntry{Good enough code}
-  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEngine{quarto::html}
   %\VignetteEncoding{UTF-8}
 ---
 
-```{r, include = FALSE}
+```{r}
+#| include: false
 knitr::opts_chunk$set(
   collapse = TRUE,
   comment = "#>"
 )
 ```
 
-```{r setup}
+```{r}
+#| label: setup
 library(gerp)
 ```
 
@@ -22,13 +23,20 @@ library(gerp)
 
 Use `grp_code()` to create the `R/` code folder in your projects: 
 
-```{r grp_code, echo=FALSE, out.width='100%', eval=TRUE, fig.align='center'}
+```{r}
+#| label: grp_code
+#| echo: false
+#| eval: true
+#| out-width: 100%
+#| fig-align: center
 knitr::include_graphics("../man/figures/grp_code.png")
 ```
 
 The `grp_code()` creates the following files:
 
-```{r code, eval=FALSE}
+```{r}
+#| label: code
+#| eval: false
 R/
   ├── data.R
   ├── import.R
@@ -42,7 +50,8 @@ You can choose to have regular R script headers or `roxygen2` headers:
 
 #### `roxygen = TRUE` (default)
 
-```{r , eval=FALSE}
+```{r}
+#| eval: false
 #' @title 
 #' 
 #' 
@@ -59,7 +68,8 @@ You can choose to have regular R script headers or `roxygen2` headers:
 
 #### `roxygen = FALSE`
 
-```{r , eval=FALSE}
+```{r}
+#| eval: false
 #=====================================================================#
 # This is code to create:
 # Authored by and feedback to:
@@ -72,7 +82,8 @@ You can choose to have regular R script headers or `roxygen2` headers:
 
 The `R/data.R` file should be used for documenting datasets in your project. See example below:
 
-```{r , eval=FALSE}
+```{r}
+#| eval: false
 #' Title (dataset description)
 #'
 #' @format A dataset with variables:
@@ -92,7 +103,12 @@ This will create the `.Rd` document so your dataset is accessible in the **Help*
 
 <br>
 
-```{r data-rd, echo=FALSE, out.width='70%', eval=TRUE, fig.align='center'}
+```{r}
+#| label: data-rd
+#| echo: false
+#| eval: true
+#| out-width: 70%
+#| fig-align: center
 knitr::include_graphics("../man/figures/data-rd.png")
 ```
 
@@ -100,7 +116,8 @@ knitr::include_graphics("../man/figures/data-rd.png")
 
 Even if you're not using [`roxygen2` tags](https://roxygen2.r-lib.org/articles/rd.html), it's a good idea to put a header on your code files. This helps collaborators (and you!) track what the script does.
 
-```{r eval=FALSE}
+```{r}
+#| eval: false
 gerp::grp_headr()
 #~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#
 # This is code to create:
@@ -114,7 +131,8 @@ gerp::grp_headr()
 
 `gerp::grp_sect()` will create a code section based on a `name` input. Use `level` to create nested sections (`#` is level 1, `##` is level 2, etc.):
 
-```{r eval=FALSE}
+```{r}
+#| eval: false
 gerp::grp_sect(name = "import")
 # import -----------------------------------------------------------------------
 gerp::grp_sect(name = "read csv files", level = 2)

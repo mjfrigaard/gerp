@@ -1,13 +1,14 @@
 ---
 title: "Where do I start?"
-output: rmarkdown::html_vignette
 vignette: >
   %\VignetteIndexEntry{Where do I start?}
-  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEngine{quarto::html}
   %\VignetteEncoding{UTF-8}
 ---
 
-```{r setup, include = FALSE}
+```{r}
+#| label: setup
+#| include: false
 knitr::opts_chunk$set(
   collapse = TRUE,
   comment = "#>", 
@@ -38,7 +39,8 @@ R is an open-source programming language, so anyone can create an R package. The
 
 Enter the code below in your R console to download the most recent version of `gerp` from GitHub:
 
-```{r eval=FALSE}
+```{r}
+#| eval: false
 install.packages("pak")
 pak::pak("mjfrigaard/gerp")
 ```
@@ -47,7 +49,8 @@ pak::pak("mjfrigaard/gerp")
 
 After `gerp` is installed, load the package using the `library()` function
 
-```{r eval=FALSE}
+```{r}
+#| eval: false
 library(gerp)
 ```
 
@@ -55,7 +58,9 @@ library(gerp)
 
 To create a new `gerp` project, enter the following code in your **Console** (RStudio or Positron):
 
-```{r grp_create, eval=FALSE}
+```{r}
+#| label: grp_create
+#| eval: false
 gerp::grp_create("~/projects/my-project")
 ```
 
@@ -69,7 +74,13 @@ To re-open my project in RStudio, I navigate to the `.Rproj` file and double-cli
 
 <br>
 
-```{r open_new_proj-gif, echo=FALSE, eval=TRUE, out.width='90%', fig.align='center', fig.cap='Open gerp project'}
+```{r}
+#| label: open_new_proj-gif
+#| echo: false
+#| eval: true
+#| out-width: 90%
+#| fig-align: center
+#| fig-cap: Open gerp project
 knitr::include_graphics("../man/figures/open_new_proj.gif")
 ```
 

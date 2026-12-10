@@ -1,13 +1,14 @@
 ---
 title: "Names"
-output: rmarkdown::html_vignette
 vignette: >
   %\VignetteIndexEntry{Names}
-  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEngine{quarto::html}
   %\VignetteEncoding{UTF-8}
 ---
 
-```{r setup, include = FALSE}
+```{r}
+#| label: setup
+#| include: false
 knitr::opts_chunk$set(
   collapse = TRUE,
   comment = "#>",
@@ -15,7 +16,11 @@ knitr::opts_chunk$set(
 )
 ```
 
-```{r pkg, message=FALSE, warning=FALSE, eval=TRUE}
+```{r}
+#| label: pkg
+#| message: false
+#| warning: false
+#| eval: true
 library(gerp)
 ```
 
@@ -180,7 +185,9 @@ gerp::grp_name("first_day_of_the_month", abbr = TRUE)
 
 *`grp_name()` replaces the following symbols with abbreviations:*
 
-```{r all-abbreviations, eval=FALSE}
+```{r}
+#| label: all-abbreviations
+#| eval: false
 gerp::grp_name("~ ! @ # $ % ^ & * — = +")
 ```
 
@@ -190,7 +197,9 @@ gerp::grp_name("~ ! @ # $ % ^ & * — = +")
 pk
 > *It also reorganizes names with numbers prefixes:*
 
-```{r abbreviations, eval=FALSE}
+```{r}
+#| label: abbreviations
+#| eval: false
 grp_name("20 % of this & that")
 ```
 
@@ -200,7 +209,9 @@ grp_name("20 % of this & that")
 
 > *`grp_name()` converts just about any string of characters into something that can be assigned to R variables.*
 
-```{r crazy-names, eval=FALSE}
+```{r}
+#| label: crazy-names
+#| eval: false
 grp_name("123456 ! bingo + bongo")
 ```
 
@@ -210,7 +221,9 @@ grp_name("123456 ! bingo + bongo")
 
 > *To ensure the names aren't too long or repeat terms, `grp_name()` won't repeat symbols* 
 
-```{r no-repeat, eval=FALSE}
+```{r}
+#| label: no-repeat
+#| eval: false
 gerp::grp_name("... !! ++")
 ```
 

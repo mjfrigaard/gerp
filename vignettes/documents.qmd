@@ -1,20 +1,21 @@
 ---
 title: "Good enough documents"
-output: rmarkdown::html_vignette
 vignette: >
   %\VignetteIndexEntry{Good enough documents}
-  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEngine{quarto::html}
   %\VignetteEncoding{UTF-8}
 ---
 
-```{r, include = FALSE}
+```{r}
+#| include: false
 knitr::opts_chunk$set(
   collapse = TRUE,
   comment = "#>"
 )
 ```
 
-```{r setup}
+```{r}
+#| label: setup
 library(gerp)
 ```
 
@@ -24,13 +25,20 @@ The `grp_dev()` function creates an R Markdown file for development: `dev/notebo
 
 <br>
 
-```{r grp_dev-gif, echo=FALSE, out.width='100%', eval=TRUE, fig.align='center'}
+```{r}
+#| label: grp_dev-gif
+#| echo: false
+#| eval: true
+#| out-width: 100%
+#| fig-align: center
 knitr::include_graphics("../man/figures/grp_dev.png")
 ```
 
 <br>
 
-```{r dev, eval=FALSE}
+```{r}
+#| label: dev
+#| eval: false
 dev/
   └── notebook.Rmd
 ```
@@ -44,13 +52,20 @@ The `grp_report()` function creates polished R Markdown file for finalizing a re
 
 <br>
 
-```{r grp_report-gif, echo=FALSE, out.width='100%', eval=TRUE, fig.align='center'}
+```{r}
+#| label: grp_report-gif
+#| echo: false
+#| eval: true
+#| out-width: 100%
+#| fig-align: center
 knitr::include_graphics("../man/figures/grp_report.png")
 ```
 
 <br>
 
-```{r report, eval=FALSE}
+```{r}
+#| label: report
+#| eval: false
 report/
   └── manuscript.Rmd
 ```

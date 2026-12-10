@@ -1,13 +1,14 @@
 ---
 title: "Naming workflow"
-output: rmarkdown::html_vignette
 vignette: >
   %\VignetteIndexEntry{Naming workflow}
-  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEngine{quarto::html}
   %\VignetteEncoding{UTF-8}
 ---
 
-```{r setup, include = FALSE}
+```{r}
+#| label: setup
+#| include: false
 knitr::opts_chunk$set(
   collapse = TRUE,
   comment = "#>",
@@ -15,7 +16,9 @@ knitr::opts_chunk$set(
 )
 ```
 
-```{r pkgs, eval=TRUE}
+```{r}
+#| label: pkgs
+#| eval: true
 library(gerp)
 library(tibble)
 library(readr)
@@ -83,7 +86,9 @@ In the event I've created an object in R and need to export it, the workflow is 
 
 Assume I've created `new_data`, which I want to store in the `data/` folder:
 
-```{r new_data, eval=TRUE}
+```{r}
+#| label: new_data
+#| eval: true
 new_data <- tibble::tribble(
    ~x,                 ~y,    ~z,
   "J",   3.78788225133507, FALSE,
@@ -100,7 +105,8 @@ new_data <- tibble::tribble(
 new_data
 ```
 
-```{r , eval=FALSE}
+```{r}
+#| eval: false
 # store name
 exrt_nm <- gerp::grp_fname("new_data")
 ```
@@ -109,7 +115,8 @@ exrt_nm <- gerp::grp_fname("new_data")
 ✔ '2023-04-10_new-data' is copied to the clipboard!
 ```
 
-```{r , eval=FALSE}
+```{r}
+#| eval: false
 # paste to check export path
 paste0("data/", "2023-04-10_new-data", ".rds")
 ```
@@ -118,12 +125,15 @@ paste0("data/", "2023-04-10_new-data", ".rds")
 [1] "data/2023-04-10_new-data.rds"
 ```
 
-```{r , eval=FALSE}
+```{r}
+#| eval: false
 # store 
 exrt_pth <- paste0("data/", "2023-04-10_new-data", ".rds")
 ```
 
-```{r export_my_data, eval=FALSE}
+```{r}
+#| label: export_my_data
+#| eval: false
 # export
 readr::write_rds(x = new_data, file = exrt_pth)
 grp_path("data", tree = TRUE)

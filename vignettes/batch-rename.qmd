@@ -1,20 +1,24 @@
 ---
 title: "Batch-rename files"
-output: rmarkdown::html_vignette
 vignette: >
   %\VignetteIndexEntry{Batch-rename files}
-  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEngine{quarto::html}
   %\VignetteEncoding{UTF-8}
 ---
 
-```{r setup, include = FALSE}
+```{r}
+#| label: setup
+#| include: false
 knitr::opts_chunk$set(
   collapse = TRUE,
   comment = "#>"
 )
 ```
 
-```{r pkgs, message=FALSE, warning=FALSE}
+```{r}
+#| label: pkgs
+#| message: false
+#| warning: false
 library(gerp)
 ```
 
@@ -24,7 +28,8 @@ This vignette covers `grp_batch_rename()`, a function that gives you the ability
 
 Below we'll create a folder of messy file names in a temporary folder.
 
-```{r create-files}
+```{r}
+#| label: create-files
 tmp_files <- file.path(tempdir(), "filenames")
 dir.create(tmp_files)
 messy <- c(
@@ -39,7 +44,8 @@ file.create(file.path(tmp_files, messy))
 
 Confirm this with `gerp::grp_path()`
 
-```{r confirm-files}
+```{r}
+#| label: confirm-files
 gerp::grp_path(tmp_files, tree = TRUE)
 ```
 
@@ -57,25 +63,30 @@ The files in the temporary `filenames/` folder are a mess, and I want to rename 
 
 Preview the new names with `dry_run = TRUE`:
 
-```{r dry-run}
+```{r}
+#| label: dry-run
 preview <- gerp::grp_batch_rename(tmp_files, dry_run = TRUE)
 basename(preview$new)
 ```
 
 Then rename the files:
 
-```{r rename}
+```{r}
+#| label: rename
 gerp::grp_batch_rename(tmp_files)
 ```
 
 And confirm with `gerp::grp_path()`
 
-```{r confirm-rename}
+```{r}
+#| label: confirm-rename
 gerp::grp_path(tmp_files, tree = TRUE)
 ```
 
 **NOTE:** `grp_batch_rename()` can't change the ***content*** of the files (and you wouldn't want it to).
 
-```{r cleanup, include=FALSE}
+```{r}
+#| label: cleanup
+#| include: false
 unlink(tmp_files, recursive = TRUE)
 ```

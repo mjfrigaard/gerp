@@ -1,20 +1,21 @@
 ---
 title: "Good enough data"
-output: rmarkdown::html_vignette
 vignette: >
   %\VignetteIndexEntry{Good enough data}
-  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEngine{quarto::html}
   %\VignetteEncoding{UTF-8}
 ---
 
-```{r, include = FALSE}
+```{r}
+#| include: false
 knitr::opts_chunk$set(
   collapse = TRUE,
   comment = "#>"
 )
 ```
 
-```{r setup}
+```{r}
+#| label: setup
 library(gerp)
 ```
 
@@ -22,7 +23,12 @@ library(gerp)
 
 Use `grp_data()` to create the data folders in your R projects: 
 
-```{r grp_data-gif, echo=FALSE, out.width='100%', eval=TRUE, fig.align='center'}
+```{r}
+#| label: grp_data-gif
+#| echo: false
+#| eval: true
+#| out-width: 100%
+#| fig-align: center
 knitr::include_graphics("../man/figures/grp_data.png")
 ```
 
@@ -30,7 +36,9 @@ knitr::include_graphics("../man/figures/grp_data.png")
 
 The `grp_data()` creates three folders and a `data.md` file.
 
-```{r grp_data, eval=FALSE}
+```{r}
+#| label: grp_data
+#| eval: false
 ├── data.md
 ├── data
 ├── data-raw
@@ -48,14 +56,18 @@ The `grp_data()` creates three folders and a `data.md` file.
 
 For example, I have stored the `wu_data.csv` data stored in `inst/exdata/`:
 
-```{r extdata-wu_data-csv, eval=FALSE}
+```{r}
+#| label: extdata-wu_data-csv
+#| eval: false
 inst/extdata/
         └── wu_data.csv
 ```
 
 The code to download `wu_data.csv` from Github in `data-raw/wu_df.R` (see below)
 
-```{r data-raw-wu_df, eval=FALSE}
+```{r}
+#| label: data-raw-wu_df
+#| eval: false
 ## code to prepare `wu_df` dataset goes here
 wu_df <- utils::read.csv(
   "https://raw.githubusercontent.com/mjfrigaard/gerp/main/inst/extdata/wu_data.csv")
@@ -64,7 +76,9 @@ usethis::use_data(wu_df, overwrite = TRUE)
 
 The `usethis::use_data(wu_df, overwrite = TRUE)` command will automatically save this to the `data/` folder.
 
-```{r data-wu_df, eval=FALSE}
+```{r}
+#| label: data-wu_df
+#| eval: false
 data
   └── wu_df.rda
 ```
