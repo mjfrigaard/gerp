@@ -42,7 +42,7 @@ gerp::grp_create("~/projects/my-project")
 
   
 
-![New gerp project!](../reference/figures/grp_create.png)
+![](../reference/figures/grp_create.png)
 
 New gerp project!
 
@@ -61,7 +61,7 @@ double-click on it to open RStudio:
 
   
 
-![Opening an RStudio project](../reference/figures/open_rproj.gif)
+![](../reference/figures/open_rproj.gif)
 
 Opening an RStudio project
 

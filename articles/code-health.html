@@ -94,14 +94,13 @@
 <p>Run the tests, then measure line coverage with <code>covr</code>:</p>
 <div class="cell">
 <div class="sourceCode cell-code" id="cb1"><pre class="downlit sourceCode r">
-<code class="sourceCode R"><span><span class="fu">testthat</span><span class="fu">::</span><span class="fu"><a href="https://testthat.r-lib.org/reference/test_package.html" class="external-link">test_local</a></span><span class="op">(</span><span class="st">".."</span>, reporter <span class="op">=</span> <span class="st">"summary"</span><span class="op">)</span></span>
+<code class="sourceCode R"><span><span class="fu">testthat</span><span class="fu">::</span><span class="fu"><a href="https://testthat.r-lib.org/reference/test_package.html" class="external-link">test_local</a></span><span class="op">(</span><span class="st">".."</span>, reporter <span class="op">=</span> <span class="st">"summary"</span>, stop_on_failure <span class="op">=</span> <span class="cn">FALSE</span><span class="op">)</span></span>
 <span><span class="co">#&gt; batch-rename: ......</span></span>
 <span><span class="co">#&gt; names: ................</span></span>
 <span><span class="co">#&gt; paths: ...........</span></span>
 <span><span class="co">#&gt; scaffold: ......</span></span>
 <span><span class="co">#&gt; </span></span>
-<span><span class="co">#&gt; ══ DONE ════════════════════════════════════════════════════════════════════════</span></span>
-<span><span class="co">#&gt; Nice code.</span></span></code></pre></div>
+<span><span class="co">#&gt; ══ DONE ════════════════════════════════════════════════════════════════════════</span></span></code></pre></div>
 </div>
 <div class="cell">
 <div class="sourceCode cell-code" id="cb2"><pre class="downlit sourceCode r">

@@ -86,7 +86,7 @@ double-click on it. In Positron, use **File \> Open Folder**.
 
   
 
-![Open gerp project](../reference/figures/open_new_proj.gif)
+![](../reference/figures/open_new_proj.gif)
 
 Open gerp project
 
@@ -96,7 +96,7 @@ Open gerp project
     computing.](https://swcarpentry.github.io/good-enough-practices-in-scientific-computing/)
     Wilson G, Bryan J, Cranston K, Kitzes J, Nederbragt L, et al. (2017)
     PLOS Computational Biology 13(6): e1005510.
-    <https://doi.org/10.1371/journal.pcbi.1005510>
+    https://doi.org/10.1371/journal.pcbi.1005510
 
 2.  [What They Forgot to Teach You About R](https://rstats.wtf).
     Jennifer Bryan, Jim Hester

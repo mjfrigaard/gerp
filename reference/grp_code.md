@@ -30,10 +30,10 @@ grp_code(path = ".", roxygen = TRUE)
 ``` r
 tmp <- file.path(tempdir(), "code-example")
 grp_code(tmp)
-#> ✔ Writing /tmp/Rtmp7Ld2Le/code-example/R/import.R
-#> ✔ Writing /tmp/Rtmp7Ld2Le/code-example/R/tidy.R
-#> ✔ Writing /tmp/Rtmp7Ld2Le/code-example/R/wrangle.R
-#> ✔ Writing /tmp/Rtmp7Ld2Le/code-example/R/visualize.R
-#> ✔ Writing /tmp/Rtmp7Ld2Le/code-example/R/model.R
-#> ✔ Writing /tmp/Rtmp7Ld2Le/code-example/R/data.R
+#> ✔ Writing /tmp/Rtmp9p9xsv/code-example/R/import.R
+#> ✔ Writing /tmp/Rtmp9p9xsv/code-example/R/tidy.R
+#> ✔ Writing /tmp/Rtmp9p9xsv/code-example/R/wrangle.R
+#> ✔ Writing /tmp/Rtmp9p9xsv/code-example/R/visualize.R
+#> ✔ Writing /tmp/Rtmp9p9xsv/code-example/R/model.R
+#> ✔ Writing /tmp/Rtmp9p9xsv/code-example/R/data.R
 ```

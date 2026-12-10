@@ -12,7 +12,9 @@
 <link href="../deps/Fira_Sans_Condensed-0.5.0/font.css" rel="stylesheet">
 <link href="../deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
 <link href="../deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
-<script src="../deps/headroom-0.11.0/headroom.min.js"></script><script src="../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../deps/search-1.0.0/fuse.min.js"></script><script src="../deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="../pkgdown.js"></script><meta property="og:title" content="Good enough code">
+<script src="../deps/headroom-0.11.0/headroom.min.js"></script><script src="../deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="../deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="../deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="../deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="../deps/search-1.0.0/fuse.min.js"></script><script src="../deps/search-1.0.0/mark.min.js"></script><script src="code_files/libs/quarto-html/popper.min.js"></script><script src="code_files/libs/quarto-html/tippy.umd.min.js"></script><link href="code_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="code_files/libs/quarto-html/light-border.css" rel="stylesheet">
+<!-- pkgdown --><script src="../pkgdown.js"></script><meta property="og:title" content="Good enough code">
 </head>
 <body>
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
@@ -68,47 +70,56 @@
 
 
   </div>
-</nav><div class="container template-article">
-
-
-
-
+</nav><div class="container template-quarto">
 <div class="row">
   <main id="main" class="col-md-9"><div class="page-header">
 
       <h1>Good enough code</h1>
-            
-      
 
-      <div class="d-none name"><code>code.Rmd</code></div>
+
+
+
+
+      <div class="d-none name"><code></code></div>
     </div>
 
-    
-    
-<div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
+
+
+
+
+
+    <div class="cell">
+<div class="sourceCode cell-code" id="cb1"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://mjfrigaard.github.io/gerp/">gerp</a></span><span class="op">)</span></span></code></pre></div>
-<div class="section level2">
-<h2 id="grp_code">
+</div>
+<section class="section level2"><h2 id="grp_code">
 <code>grp_code()</code><a class="anchor" aria-label="anchor" href="#grp_code"></a>
 </h2>
-<p>Use <code><a href="../reference/grp_code.html">grp_code()</a></code> to create the <code>R/</code> code folder
-in your projects:</p>
-<p><img src="../reference/figures/grp_code.png" class="r-plt" alt="" width="100%" style="display: block; margin: auto;"></p>
+<p>Use <code><a href="../reference/grp_code.html">grp_code()</a></code> to create the <code>R/</code> code folder in your projects:</p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure><p><img src="../reference/figures/grp_code.png" class="quarto-figure quarto-figure-center" style="width:100.0%"></p>
+</figure>
+</div>
+</div>
+</div>
 <p>The <code><a href="../reference/grp_code.html">grp_code()</a></code> creates the following files:</p>
-<div class="sourceCode" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" tabindex="-1"></a>R<span class="sc">/</span></span>
-<span id="cb2-2"><a href="#cb2-2" tabindex="-1"></a>  ├── data.R</span>
-<span id="cb2-3"><a href="#cb2-3" tabindex="-1"></a>  ├── import.R</span>
-<span id="cb2-4"><a href="#cb2-4" tabindex="-1"></a>  ├── model.R</span>
-<span id="cb2-5"><a href="#cb2-5" tabindex="-1"></a>  ├── tidy.R</span>
-<span id="cb2-6"><a href="#cb2-6" tabindex="-1"></a>  ├── visualize.R</span>
-<span id="cb2-7"><a href="#cb2-7" tabindex="-1"></a>  └── wrangle.R</span></code></pre></div>
-<p>You can choose to have regular R script headers or
-<code>roxygen2</code> headers:</p>
-<div class="section level5">
-<h5 id="roxygen-true-default">
+<div class="cell">
+<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>R<span class="sc">/</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  ├── data.R</span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>  ├── import.R</span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a>  ├── model.R</span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a>  ├── tidy.R</span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>  ├── visualize.R</span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>  └── wrangle.R</span></code></pre></div>
+</div>
+<p>You can choose to have regular R script headers or <code>roxygen2</code> headers:</p>
+<section class="level4"><h5 id="roxygen-true-default">
 <code>roxygen = TRUE</code> (default)<a class="anchor" aria-label="anchor" href="#roxygen-true-default"></a>
 </h5>
-<div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
+<div class="cell">
+<div class="sourceCode cell-code" id="cb3"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">#' @title </span></span>
 <span><span class="co">#' </span></span>
 <span><span class="co">#' </span></span>
@@ -122,11 +133,11 @@ in your projects:</p>
 <span><span class="co">#' </span></span>
 <span><span class="co">#'</span></span></code></pre></div>
 </div>
-<div class="section level5">
-<h5 id="roxygen-false">
+</section><section class="level4"><h5 id="roxygen-false">
 <code>roxygen = FALSE</code><a class="anchor" aria-label="anchor" href="#roxygen-false"></a>
 </h5>
-<div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
+<div class="cell">
+<div class="sourceCode cell-code" id="cb4"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">#=====================================================================#</span></span>
 <span><span class="co"># This is code to create:</span></span>
 <span><span class="co"># Authored by and feedback to:</span></span>
@@ -134,13 +145,12 @@ in your projects:</p>
 <span><span class="co"># Version:</span></span>
 <span><span class="co">#=====================================================================#</span></span></code></pre></div>
 </div>
-<div class="section level4">
-<h4 id="rdata-r">
+</section><section class="level3"><h4 id="rdata-r">
 <code>R/data.R</code><a class="anchor" aria-label="anchor" href="#rdata-r"></a>
 </h4>
-<p>The <code>R/data.R</code> file should be used for documenting
-datasets in your project. See example below:</p>
-<div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
+<p>The <code>R/data.R</code> file should be used for documenting datasets in your project. See example below:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb5"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="co">#' Title (dataset description)</span></span>
 <span><span class="co">#'</span></span>
 <span><span class="co">#' @format A dataset with variables:</span></span>
@@ -154,19 +164,22 @@ datasets in your project. See example below:</p>
 <span><span class="co">#' @source Link to data: https://en.wikipedia.org/wiki/Wu-Tang_Clan</span></span>
 <span><span class="co">#' (downloaded YYYY-MM-DD)</span></span>
 <span><span class="st">'wu_df'</span></span></code></pre></div>
-<p>This will create the <code>.Rd</code> document so your dataset is
-accessible in the <strong>Help</strong> pane.</p>
+</div>
+<p>This will create the <code>.Rd</code> document so your dataset is accessible in the <strong>Help</strong> pane.</p>
 <p><br></p>
-<p><img src="../reference/figures/data-rd.png" class="r-plt" alt="" width="70%" style="display: block; margin: auto;"></p>
+<div class="cell" data-layout-align="center">
+<div class="cell-output-display">
+<div class="quarto-figure quarto-figure-center">
+<figure><p><img src="../reference/figures/data-rd.png" class="quarto-figure quarto-figure-center" style="width:70.0%"></p>
+</figure>
 </div>
 </div>
-<div class="section level2">
-<h2 id="headers">Headers<a class="anchor" aria-label="anchor" href="#headers"></a>
+</div>
+</section></section><section class="section level2"><h2 id="headers">Headers<a class="anchor" aria-label="anchor" href="#headers"></a>
 </h2>
-<p>Even if you’re not using <a href="https://roxygen2.r-lib.org/articles/rd.html" class="external-link"><code>roxygen2</code>
-tags</a>, it’s a good idea to put a header on your code files. This
-helps collaborators (and you!) track what the script does.</p>
-<div class="sourceCode" id="cb6"><pre class="downlit sourceCode r">
+<p>Even if you’re not using <a href="https://roxygen2.r-lib.org/articles/rd.html" class="external-link"><code>roxygen2</code> tags</a>, it’s a good idea to put a header on your code files. This helps collaborators (and you!) track what the script does.</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb6"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">gerp</span><span class="fu">::</span><span class="fu"><a href="../reference/grp_headr.html">grp_headr</a></span><span class="op">(</span><span class="op">)</span></span>
 <span><span class="co">#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#</span></span>
 <span><span class="co"># This is code to create:</span></span>
@@ -174,26 +187,167 @@ helps collaborators (and you!) track what the script does.</p>
 <span><span class="co"># MIT License</span></span>
 <span><span class="co"># Version:</span></span>
 <span><span class="co">#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#</span></span></code></pre></div>
-<div class="section level3">
-<h3 id="sections">Sections<a class="anchor" aria-label="anchor" href="#sections"></a>
+</div>
+<section class="level2"><h3 id="sections">Sections<a class="anchor" aria-label="anchor" href="#sections"></a>
 </h3>
-<p><code><a href="../reference/grp_sect.html">gerp::grp_sect()</a></code> will create a code section based on a
-<code>name</code> input. Use <code>level</code> to create nested
-sections (<code>#</code> is level 1, <code>##</code> is level 2,
-etc.):</p>
-<div class="sourceCode" id="cb7"><pre class="downlit sourceCode r">
+<p><code><a href="../reference/grp_sect.html">gerp::grp_sect()</a></code> will create a code section based on a <code>name</code> input. Use <code>level</code> to create nested sections (<code>#</code> is level 1, <code>##</code> is level 2, etc.):</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb7"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">gerp</span><span class="fu">::</span><span class="fu"><a href="../reference/grp_sect.html">grp_sect</a></span><span class="op">(</span>name <span class="op">=</span> <span class="st">"import"</span><span class="op">)</span></span>
 <span><span class="co"># import -----------------------------------------------------------------------</span></span>
 <span><span class="fu">gerp</span><span class="fu">::</span><span class="fu"><a href="../reference/grp_sect.html">grp_sect</a></span><span class="op">(</span>name <span class="op">=</span> <span class="st">"read csv files"</span>, level <span class="op">=</span> <span class="fl">2</span><span class="op">)</span></span>
 <span><span class="co">## read csv files --------------------------------------------------------------</span></span></code></pre></div>
-<p>These are handy if you use the document outline in RStudio or
-Positron.</p>
 </div>
-</div>
-  </main><aside class="col-md-3"><nav id="toc" aria-label="Table of contents"><h2>On this page</h2>
+<p>These are handy if you use the document outline in RStudio or Positron.</p>
+</section></section><script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'light-border',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config);
+    }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script></main><aside class="col-md-3"><nav id="toc" aria-label="Table of contents"><h2>On this page</h2>
     </nav></aside>
 </div>
-
 
 
     <footer><div class="pkgdown-footer-left">

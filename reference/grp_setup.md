@@ -41,8 +41,8 @@ grp_setup(path = ".")
 ``` r
 tmp <- file.path(tempdir(), "setup-example")
 grp_setup(tmp)
-#> ✔ Writing /tmp/Rtmp7Ld2Le/setup-example/changelog.md
-#> ✔ Writing /tmp/Rtmp7Ld2Le/setup-example/CITATION
-#> ✔ Writing /tmp/Rtmp7Ld2Le/setup-example/requirements.md
-#> ✔ Writing /tmp/Rtmp7Ld2Le/setup-example/LICENSE
+#> ✔ Writing /tmp/Rtmp9p9xsv/setup-example/changelog.md
+#> ✔ Writing /tmp/Rtmp9p9xsv/setup-example/CITATION
+#> ✔ Writing /tmp/Rtmp9p9xsv/setup-example/requirements.md
+#> ✔ Writing /tmp/Rtmp9p9xsv/setup-example/LICENSE
 ```

@@ -12,14 +12,13 @@ Run the tests, then measure line coverage with `covr`:
 
 ``` r
 
-testthat::test_local("..", reporter = "summary")
+testthat::test_local("..", reporter = "summary", stop_on_failure = FALSE)
 #> batch-rename: ......
 #> names: ................
 #> paths: ...........
 #> scaffold: ......
 #> 
 #> ══ DONE ════════════════════════════════════════════════════════════════════════
-#> Nice code.
 ```
 
 ``` r

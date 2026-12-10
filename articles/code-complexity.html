@@ -99,7 +99,7 @@
 <span><span class="co">#&gt; Complexity: 18.3 per 100 SLOC; top 20% of files hold 57%</span></span>
 <span><span class="co">#&gt; Hotspot:    names.R (11)</span></span>
 <span><span class="co">#&gt; DRYness:    0.73</span></span>
-<span><span class="co">#&gt; Untested:   grp_report, use_grp_template, grp_confirm, ide_call, grp_data, insert_text, grp_dev, grp_fpath, check_home_dir, check_nested_proj, proj_criteria, symb2abbr, move_num_prefix, clean_stem, copy_result</span></span>
+<span><span class="co">#&gt; Untested:   use_grp_template, grp_confirm, ide_call, symb2abbr, move_num_prefix, clean_stem, copy_result, grp_data, insert_text, grp_fpath, check_home_dir, check_nested_proj, proj_criteria, grp_dev, grp_report</span></span>
 <span><span class="co">#&gt; Flags:      thin tests; untested functions</span></span></code></pre></div>
 </div>
 <section class="level2"><h2 id="metrics-and-thresholds">Metrics and thresholds<a class="anchor" aria-label="anchor" href="#metrics-and-thresholds"></a>
@@ -258,14 +258,6 @@
 <td style="text-align: right;">0.83</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">data.R</td>
-<td style="text-align: right;">5</td>
-<td style="text-align: right;">28</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">0.0</td>
-<td style="text-align: right;">0.70</td>
-</tr>
-<tr class="even">
 <td style="text-align: left;">grp_data.R</td>
 <td style="text-align: right;">5</td>
 <td style="text-align: right;">21</td>
@@ -273,21 +265,29 @@
 <td style="text-align: right;">0.0</td>
 <td style="text-align: right;">0.81</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left;">grp_report.R</td>
-<td style="text-align: right;">4</td>
-<td style="text-align: right;">15</td>
+<tr class="even">
+<td style="text-align: left;">data.R</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">28</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">0.0</td>
-<td style="text-align: right;">0.79</td>
+<td style="text-align: right;">0.70</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;">grp_dev.R</td>
 <td style="text-align: right;">4</td>
 <td style="text-align: right;">14</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">0.0</td>
 <td style="text-align: right;">0.78</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">grp_report.R</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0.0</td>
+<td style="text-align: right;">0.79</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">gerp-package.R</td>
@@ -305,21 +305,21 @@
 </h2>
 <p>Any function whose name never appears in a file under <code>tests/</code> is listed below.</p>
 <ul>
-<li><code>grp_report</code></li>
 <li><code>use_grp_template</code></li>
 <li><code>grp_confirm</code></li>
 <li><code>ide_call</code></li>
-<li><code>grp_data</code></li>
-<li><code>insert_text</code></li>
-<li><code>grp_dev</code></li>
-<li><code>grp_fpath</code></li>
-<li><code>check_home_dir</code></li>
-<li><code>check_nested_proj</code></li>
-<li><code>proj_criteria</code></li>
 <li><code>symb2abbr</code></li>
 <li><code>move_num_prefix</code></li>
 <li><code>clean_stem</code></li>
 <li><code>copy_result</code></li>
+<li><code>grp_data</code></li>
+<li><code>insert_text</code></li>
+<li><code>grp_fpath</code></li>
+<li><code>check_home_dir</code></li>
+<li><code>check_nested_proj</code></li>
+<li><code>proj_criteria</code></li>
+<li><code>grp_dev</code></li>
+<li><code>grp_report</code></li>
 </ul>
 <p>This list comes from a name match, not line coverage. See <code><a href="../articles/code-health.html">vignette("code-health")</a></code> for line coverage with <code>covr</code>.</p>
 </section><section class="level2"><h2 id="reproducing-the-report">Reproducing the report<a class="anchor" aria-label="anchor" href="#reproducing-the-report"></a>

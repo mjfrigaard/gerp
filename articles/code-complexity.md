@@ -17,7 +17,7 @@ report
 #> Complexity: 18.3 per 100 SLOC; top 20% of files hold 57%
 #> Hotspot:    names.R (11)
 #> DRYness:    0.73
-#> Untested:   grp_report, use_grp_template, grp_confirm, ide_call, grp_data, insert_text, grp_dev, grp_fpath, check_home_dir, check_nested_proj, proj_criteria, symb2abbr, move_num_prefix, clean_stem, copy_result
+#> Untested:   use_grp_template, grp_confirm, ide_call, symb2abbr, move_num_prefix, clean_stem, copy_result, grp_data, insert_text, grp_fpath, check_home_dir, check_nested_proj, proj_criteria, grp_dev, grp_report
 #> Flags:      thin tests; untested functions
 ```
 
@@ -62,10 +62,10 @@ branch on abbreviation and clipboard options.
 | utils.R            |   28 |       17 |          4 |                     14.3 |    0.74 |
 | grp_code.R         |    9 |       18 |          3 |                     33.3 |    0.85 |
 | grp_setup.R        |    8 |       22 |          0 |                      0.0 |    0.83 |
-| data.R             |    5 |       28 |          0 |                      0.0 |    0.70 |
 | grp_data.R         |    5 |       21 |          0 |                      0.0 |    0.81 |
-| grp_report.R       |    4 |       15 |          0 |                      0.0 |    0.79 |
+| data.R             |    5 |       28 |          0 |                      0.0 |    0.70 |
 | grp_dev.R          |    4 |       14 |          0 |                      0.0 |    0.78 |
+| grp_report.R       |    4 |       15 |          0 |                      0.0 |    0.79 |
 | gerp-package.R     |    1 |        1 |          0 |                      0.0 |    1.00 |
 
 ## Untested functions
@@ -73,21 +73,21 @@ branch on abbreviation and clipboard options.
 Any function whose name never appears in a file under `tests/` is listed
 below.
 
-- `grp_report`
 - `use_grp_template`
 - `grp_confirm`
 - `ide_call`
-- `grp_data`
-- `insert_text`
-- `grp_dev`
-- `grp_fpath`
-- `check_home_dir`
-- `check_nested_proj`
-- `proj_criteria`
 - `symb2abbr`
 - `move_num_prefix`
 - `clean_stem`
 - `copy_result`
+- `grp_data`
+- `insert_text`
+- `grp_fpath`
+- `check_home_dir`
+- `check_nested_proj`
+- `proj_criteria`
+- `grp_dev`
+- `grp_report`
 
 This list comes from a name match, not line coverage. See
 [`vignette("code-health")`](https://mjfrigaard.github.io/gerp/articles/code-health.md)

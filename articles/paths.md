@@ -98,7 +98,7 @@ which I can locate using using Finder (on macOS):
 
   
 
-![folder structure on macOS](../reference/figures/my-projects.png)
+![](../reference/figures/my-projects.png)
 
 folder structure on macOS
 
@@ -119,7 +119,7 @@ like this in the Windows Explorer:
 
   
 
-![folder structure on Windows](../reference/figures/my-folders-win.png)
+![](../reference/figures/my-folders-win.png)
 
 folder structure on Windows
 
@@ -141,8 +141,7 @@ Windows Explorer image above:
 
   
 
-![Home folder RStudio
-(PC)](../reference/figures/rstudio-files-pane-win.png)
+![](../reference/figures/rstudio-files-pane-win.png)
 
 Home folder RStudio (PC)
 
@@ -159,8 +158,7 @@ folder path in the **Files** pane above the folders:
 
   
 
-![Default working directory
-(Windows)](../reference/figures/rstudio-files-path-win.png)
+![](../reference/figures/rstudio-files-path-win.png)
 
 Default working directory (Windows)
 
@@ -174,8 +172,7 @@ Options** then **Browse** to the folder you’d like to use:
 
   
 
-![Change default working
-directory](../reference/figures/new-default-wd.png)
+![](../reference/figures/new-default-wd.png)
 
 Change default working directory
 
@@ -377,8 +374,7 @@ see why in the image below:
 
   
 
-![All functions and objects in
-gerp](../reference/figures/namespacing.png)
+![](../reference/figures/namespacing.png)
 
 All functions and objects in gerp
 
@@ -390,7 +386,7 @@ yellow:
 
   
 
-![help for grp_path()](../reference/figures/namespacing-doc.png)
+![](../reference/figures/namespacing-doc.png)
 
 help for grp_path()
 
