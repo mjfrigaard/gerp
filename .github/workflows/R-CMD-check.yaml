@@ -45,6 +45,17 @@ jobs:
           needs: check
 
       - uses: r-lib/actions/check-r-package@v2
+        if: runner.os != 'Windows'
         with:
           upload-snapshots: true
           build_args: 'c("--no-manual","--compact-vignettes=gs+qpdf")'
+
+      # On Windows, quarto.exe starts an R process that can't see the
+      # package R CMD build installs, so library(gerp) fails in the
+      # vignettes. The other runners build and check the vignettes.
+      - uses: r-lib/actions/check-r-package@v2
+        if: runner.os == 'Windows'
+        with:
+          upload-snapshots: true
+          build_args: 'c("--no-manual","--no-build-vignettes")'
+          args: 'c("--no-manual","--as-cran","--ignore-vignettes")'
