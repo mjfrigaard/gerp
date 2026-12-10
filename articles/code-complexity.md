@@ -17,7 +17,7 @@ report
 #> Complexity: 18.3 per 100 SLOC; top 20% of files hold 57%
 #> Hotspot:    names.R (11)
 #> DRYness:    0.73
-#> Untested:   use_grp_template, grp_confirm, ide_call, symb2abbr, move_num_prefix, clean_stem, copy_result, grp_data, insert_text, grp_fpath, check_home_dir, check_nested_proj, proj_criteria, grp_dev, grp_report
+#> Untested:   use_grp_template, grp_confirm, ide_call, grp_data, symb2abbr, move_num_prefix, clean_stem, copy_result, insert_text, grp_fpath, check_home_dir, check_nested_proj, proj_criteria, grp_dev, grp_report
 #> Flags:      thin tests; untested functions
 ```
 
@@ -76,11 +76,11 @@ below.
 - `use_grp_template`
 - `grp_confirm`
 - `ide_call`
+- `grp_data`
 - `symb2abbr`
 - `move_num_prefix`
 - `clean_stem`
 - `copy_result`
-- `grp_data`
 - `insert_text`
 - `grp_fpath`
 - `check_home_dir`

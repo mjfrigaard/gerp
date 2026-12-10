@@ -35,20 +35,20 @@ grp_create(path, open = interactive())
 ``` r
 tmp <- file.path(tempdir(), "my-project")
 grp_create(tmp, open = FALSE)
-#> ✔ Creating /tmp/Rtmp9p9xsv/my-project
-#> ✔ Writing /tmp/Rtmp9p9xsv/my-project/changelog.md
-#> ✔ Writing /tmp/Rtmp9p9xsv/my-project/CITATION
-#> ✔ Writing /tmp/Rtmp9p9xsv/my-project/requirements.md
-#> ✔ Writing /tmp/Rtmp9p9xsv/my-project/LICENSE
-#> ✔ Writing /tmp/Rtmp9p9xsv/my-project/R/import.R
-#> ✔ Writing /tmp/Rtmp9p9xsv/my-project/R/tidy.R
-#> ✔ Writing /tmp/Rtmp9p9xsv/my-project/R/wrangle.R
-#> ✔ Writing /tmp/Rtmp9p9xsv/my-project/R/visualize.R
-#> ✔ Writing /tmp/Rtmp9p9xsv/my-project/R/model.R
-#> ✔ Writing /tmp/Rtmp9p9xsv/my-project/R/data.R
-#> ✔ Writing /tmp/Rtmp9p9xsv/my-project/data.md
-#> ✔ Writing /tmp/Rtmp9p9xsv/my-project/dev/notebook.Rmd
-#> ✔ Writing /tmp/Rtmp9p9xsv/my-project/report/manuscript.Rmd
-#> ✔ Writing /tmp/Rtmp9p9xsv/my-project/README.Rmd
-#> ✔ Writing /tmp/Rtmp9p9xsv/my-project/my-project.Rproj
+#> ✔ Creating /tmp/RtmpRhgbXC/my-project
+#> ✔ Writing /tmp/RtmpRhgbXC/my-project/changelog.md
+#> ✔ Writing /tmp/RtmpRhgbXC/my-project/CITATION
+#> ✔ Writing /tmp/RtmpRhgbXC/my-project/requirements.md
+#> ✔ Writing /tmp/RtmpRhgbXC/my-project/LICENSE
+#> ✔ Writing /tmp/RtmpRhgbXC/my-project/R/import.R
+#> ✔ Writing /tmp/RtmpRhgbXC/my-project/R/tidy.R
+#> ✔ Writing /tmp/RtmpRhgbXC/my-project/R/wrangle.R
+#> ✔ Writing /tmp/RtmpRhgbXC/my-project/R/visualize.R
+#> ✔ Writing /tmp/RtmpRhgbXC/my-project/R/model.R
+#> ✔ Writing /tmp/RtmpRhgbXC/my-project/R/data.R
+#> ✔ Writing /tmp/RtmpRhgbXC/my-project/data.md
+#> ✔ Writing /tmp/RtmpRhgbXC/my-project/dev/notebook.Rmd
+#> ✔ Writing /tmp/RtmpRhgbXC/my-project/report/manuscript.Rmd
+#> ✔ Writing /tmp/RtmpRhgbXC/my-project/README.Rmd
+#> ✔ Writing /tmp/RtmpRhgbXC/my-project/my-project.Rproj
 ```

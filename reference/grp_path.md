@@ -35,5 +35,5 @@ path(s) (invisibly if `tree = TRUE`)
 grp_path(".")
 #> /home/runner/work/gerp/gerp/docs/reference
 grp_path(tempdir(), type = "rel")
-#> ../../../../../../../tmp/Rtmp9p9xsv
+#> ../../../../../../../tmp/RtmpRhgbXC
 ```

@@ -24,5 +24,5 @@ grp_report(path = ".")
 ``` r
 tmp <- file.path(tempdir(), "report-example")
 grp_report(tmp)
-#> ✔ Writing /tmp/Rtmp9p9xsv/report-example/report/manuscript.Rmd
+#> ✔ Writing /tmp/RtmpRhgbXC/report-example/report/manuscript.Rmd
 ```
