@@ -56,6 +56,10 @@ navbar:
     - text: "Developer"
     - text: Call stacks
       href: articles/call-stacks.html
+    - text: Code health
+      href: articles/code-health.html
+    - text: Code complexity
+      href: articles/code-complexity.html
 
 reference:
 - title: "Function reference"
