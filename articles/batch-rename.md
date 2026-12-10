@@ -35,7 +35,7 @@ Confirm this with
 ``` r
 
 gerp::grp_path(tmp_files, tree = TRUE)
-#> /tmp/RtmpTUgVTa/filenames
+#> /tmp/RtmptLWMvt/filenames
 #> ├── JW7d^(2sl@deletethisandyourcareerisoverWx2.txt
 #> ├── Joe's Filenames Use Space and Punctuation.xlsx
 #> ├── fig 2.png
@@ -69,11 +69,11 @@ Preview the new names with `dry_run = TRUE`:
 
 preview <- gerp::grp_batch_rename(tmp_files, dry_run = TRUE)
 basename(preview$new)
-#> [1] "2026-12-04_jw7d-2sl-deletethisandyourcareerisoverwx2.txt"
-#> [2] "2026-12-04_joes-filenames-use-space-and-punctuation.xlsx"
-#> [3] "2026-12-04_fig-2.png"                                    
-#> [4] "2026-12-04_figure-1.png"                                 
-#> [5] "2026-12-04_myabstract.docx"
+#> [1] "2026-12-10_jw7d-2sl-deletethisandyourcareerisoverwx2.txt"
+#> [2] "2026-12-10_joes-filenames-use-space-and-punctuation.xlsx"
+#> [3] "2026-12-10_fig-2.png"                                    
+#> [4] "2026-12-10_figure-1.png"                                 
+#> [5] "2026-12-10_myabstract.docx"
 ```
 
 Then rename the files:
@@ -81,7 +81,7 @@ Then rename the files:
 ``` r
 
 gerp::grp_batch_rename(tmp_files)
-#> ✔ Renamed 5 files in /tmp/RtmpTUgVTa/filenames
+#> ✔ Renamed 5 files in /tmp/RtmptLWMvt/filenames
 ```
 
 And confirm with
@@ -90,12 +90,12 @@ And confirm with
 ``` r
 
 gerp::grp_path(tmp_files, tree = TRUE)
-#> /tmp/RtmpTUgVTa/filenames
-#> ├── 2026-12-04_fig-2.png
-#> ├── 2026-12-04_figure-1.png
-#> ├── 2026-12-04_joes-filenames-use-space-and-punctuation.xlsx
-#> ├── 2026-12-04_jw7d-2sl-deletethisandyourcareerisoverwx2.txt
-#> └── 2026-12-04_myabstract.docx
+#> /tmp/RtmptLWMvt/filenames
+#> ├── 2026-12-10_fig-2.png
+#> ├── 2026-12-10_figure-1.png
+#> ├── 2026-12-10_joes-filenames-use-space-and-punctuation.xlsx
+#> ├── 2026-12-10_jw7d-2sl-deletethisandyourcareerisoverwx2.txt
+#> └── 2026-12-10_myabstract.docx
 ```
 
 **NOTE:**

@@ -39,5 +39,5 @@ grp_data(path = ".")
 ``` r
 tmp <- file.path(tempdir(), "data-example")
 grp_data(tmp)
-#> ✔ Writing /tmp/RtmppnetdC/data-example/data.md
+#> ✔ Writing /tmp/Rtmp7Ld2Le/data-example/data.md
 ```

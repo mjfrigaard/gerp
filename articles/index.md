@@ -6,10 +6,12 @@
   files](https://mjfrigaard.github.io/gerp/articles/batch-rename.md):
 - [Call
   stacks](https://mjfrigaard.github.io/gerp/articles/call-stacks.md):
+- [Code
+  complexity](https://mjfrigaard.github.io/gerp/articles/code-complexity.md):
+- [Code
+  health](https://mjfrigaard.github.io/gerp/articles/code-health.md):
 - [Good enough
   code](https://mjfrigaard.github.io/gerp/articles/code.md):
-- [Code
-  complexity](https://mjfrigaard.github.io/gerp/articles/complexity.md):
 - [create](https://mjfrigaard.github.io/gerp/articles/create.md):
 - [Good enough
   data](https://mjfrigaard.github.io/gerp/articles/data.md):

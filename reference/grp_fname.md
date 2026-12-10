@@ -31,7 +31,7 @@ a good enough file name (invisibly if copied to the clipboard)
 
 ``` r
 grp_fname("November profits (monday)-Carl's copy", clip = FALSE)
-#> [1] "2026-12-04_november-profits-monday-carls-copy"
+#> [1] "2026-12-10_november-profits-monday-carls-copy"
 grp_fname("%file & with @_gArbage NAME.txt", date = NULL, clip = FALSE)
 #> [1] "file-with-garbage-name.txt"
 ```

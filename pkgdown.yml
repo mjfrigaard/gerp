@@ -4,8 +4,9 @@ pkgdown_sha: ~
 articles:
   batch-rename: batch-rename.html
   call-stacks: call-stacks.html
+  code-complexity: code-complexity.html
+  code-health: code-health.html
   code: code.html
-  articles/complexity: complexity.html
   create: create.html
   data: data.html
   documents: documents.html
@@ -14,7 +15,7 @@ articles:
   paths: paths.html
   setup: setup.html
   workflow: workflow.html
-last_built: 2026-12-04T18:26Z
+last_built: 2026-12-10T07:20Z
 urls:
   reference: https://mjfrigaard.github.io/gerp/reference
   article: https://mjfrigaard.github.io/gerp/articles
